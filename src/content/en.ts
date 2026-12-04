@@ -123,7 +123,7 @@ export const en = {
   work: {
     kicker: "03 / Work",
     title: "Our work.",
-    lead: "A real product we built, plus demo projects that show what your business could look like.",
+    lead: "Real products we built, plus demo projects that show what your business could look like.",
     sampleBadge: "Sample",
     realBadge: "Our project",
     sampleNote: "Samples use fictional businesses.",
@@ -137,7 +137,8 @@ export const en = {
       { id: "design", label: "Logos & flyers" },
     ],
     empty: "No project in this category yet. Ask us for one on WhatsApp and we'll show you what we can build.",
-    featured: {
+    featured: [
+     {
       title: "RideFix",
       type: "Roadside help & garage booking platform",
       place: "Sri Lanka",
@@ -153,7 +154,25 @@ export const en = {
         "Live tracking, bidding and maps behind the scenes",
       ],
       status: "Website ready · apps in development",
-    },
+     },
+     {
+      title: "CareerIS",
+      type: "Internship matching web app",
+      place: "Sri Lanka",
+      img: "/work/careeris.jpg",
+      imgMobile: "/work/careeris-mobile.jpg",
+      url: "careeris",
+      tags: ["web", "app"],
+      body: "Students build a profile, upload a CV and apply for internships. Companies post vacancies, review applicants and schedule interviews.",
+      built: [
+        "Landing page, sign-up and sign-in for students and companies",
+        "Student profiles with CV upload, search and application tracking",
+        "Company dashboard to post vacancies and manage applicants",
+        "Secure REST API with React, Spring Boot and MongoDB",
+      ],
+      status: "Full web app · React + Spring Boot",
+     },
+    ],
     items: [
       { img: "/work/ridefix-logo.jpg", title: "RideFix logo", type: "Logo & app icon", place: "RideFix", tags: ["design"], real: true },
       { img: "/work/ridefix-banner.jpg", title: "RideFix launch banner", type: "Social cover & ad", place: "RideFix", tags: ["ads", "design"], real: true },
