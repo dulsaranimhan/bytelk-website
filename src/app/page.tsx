@@ -1,13 +1,13 @@
-import Image from "next/image";
 import { getDictionary } from "@/content";
 import { site, whatsappLink } from "@/content/site";
 import { Nav } from "@/components/Nav";
 import { Hero, Arrow } from "@/components/Hero";
 import { Process } from "@/components/Process";
 import { Faq } from "@/components/Faq";
+import { Work } from "@/components/Work";
 import { ServiceIcon } from "@/components/Icons";
 import { LogoMark, Wordmark } from "@/components/LogoMark";
-import { CursorGlow, Parallax, Reveal, ScrollProgress, SplitHeading, TiltCard } from "@/components/motion";
+import { CursorGlow, Reveal, ScrollProgress, SplitHeading, TiltCard } from "@/components/motion";
 
 export default function Home() {
   const t = getDictionary("en");
@@ -46,15 +46,22 @@ export default function Home() {
             <div className="services">
               {t.services.items.map((s, i) => (
                 <Reveal key={s.title} delay={(i % 3) * 0.08}>
+                  <a href={`#work-${s.work}`} className="service-link" aria-label={`${s.title}: ${t.services.see}`}>
                   <TiltCard className="service">
                     <div className="service__icon">
                       <ServiceIcon name={s.icon} />
                     </div>
                     <h3>{s.title}</h3>
                     <p>{s.body}</p>
-                    <span className="service__tag mono">{s.tag}</span>
+                    <span className="service__tag mono">
+                      {s.tag}
+                      <span className="service__see">
+                        {t.services.see} <Arrow />
+                      </span>
+                    </span>
                     <span className="service__index mono">0{i + 1}</span>
                   </TiltCard>
+                  </a>
                 </Reveal>
               ))}
             </div>
@@ -73,36 +80,7 @@ export default function Home() {
                 <p className="lead">{t.work.lead}</p>
               </Reveal>
             </header>
-            <div className="work">
-              {t.work.items.map((w, i) => (
-                <Reveal key={w.title} delay={(i % 2) * 0.1} className={`work__cell ${"tall" in w && w.tall ? "work__cell--tall" : ""} work__cell--${i}`}>
-                  <TiltCard className="work__card" max={5}>
-                    <div className="browser">
-                      <div className="browser__bar">
-                        <i />
-                        <i />
-                        <i />
-                        <span className="mono">{w.title.toLowerCase().replace(/[^a-z]+/g, "")}.lk</span>
-                      </div>
-                      <div className="browser__view">
-                        <Parallax speed={0.25} className="browser__img">
-                          <Image src={w.img} alt={`${w.title}, ${w.type}`} fill sizes="(max-width: 900px) 100vw, 50vw" />
-                        </Parallax>
-                      </div>
-                    </div>
-                    <div className="work__meta">
-                      <div>
-                        <h3>{w.title}</h3>
-                        <p>
-                          {w.type} · {w.place}
-                        </p>
-                      </div>
-                      <span className="badge mono">{t.work.badge}</span>
-                    </div>
-                  </TiltCard>
-                </Reveal>
-              ))}
-            </div>
+            <Work t={t.work} />
           </div>
         </section>
 
