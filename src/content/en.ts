@@ -176,9 +176,6 @@ export const en = {
     items: [
       { img: "/work/ridefix-logo.jpg", title: "RideFix logo", type: "Logo & app icon", place: "RideFix", tags: ["design"], real: true },
       { img: "/work/ridefix-banner.jpg", title: "RideFix launch banner", type: "Social cover & ad", place: "RideFix", tags: ["ads", "design"], real: true },
-      { img: "/work/salon.jpg", title: "Sanduni Salon", type: "Salon website", place: "Maharagama", tags: ["web"] },
-      { img: "/work/restaurant.jpg", title: "Kithul Rest", type: "Restaurant & rest house", place: "Ella", tags: ["web"] },
-      { img: "/work/tuition.jpg", title: "Pragna Science Academy", type: "Tuition class website", place: "Gampaha", tags: ["web"] },
       { img: "/work/app-demo.jpg", title: "Kottu Corner", type: "Food ordering app", place: "Nugegoda", tags: ["app", "shop"], phone: true },
       { img: "/work/flyers.jpg", title: "Social post pack", type: "Facebook & Instagram posts", place: "Design", tags: ["ads", "design"] },
     ],
