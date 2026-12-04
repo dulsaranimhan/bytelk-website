@@ -37,11 +37,14 @@ export function Work({ t }: { t: Dictionary["work"] }) {
     history.replaceState(null, "", hash);
   }
 
-  const f = t.featured;
-  const showFeatured = filter === "all" || f.tags.includes(filter);
+  const featured = t.featured.filter((f) => filter === "all" || f.tags.includes(filter));
+  const showFeatured = featured.length > 0;
   const items = t.items.filter((w) => filter === "all" || w.tags.includes(filter));
   const counts = Object.fromEntries(
-    t.filters.map((x) => [x.id, t.items.filter((w) => w.tags.includes(x.id)).length + (f.tags.includes(x.id) ? 1 : 0)]),
+    t.filters.map((x) => [
+      x.id,
+      t.items.filter((w) => w.tags.includes(x.id)).length + t.featured.filter((f) => f.tags.includes(x.id)).length,
+    ]),
   );
 
   return (
@@ -60,7 +63,7 @@ export function Work({ t }: { t: Dictionary["work"] }) {
               >
                 {on && <motion.span layoutId="filter-pill" className="filter__pill" transition={{ type: "spring", stiffness: 400, damping: 34 }} />}
                 <span className="filter__label">{x.label}</span>
-                <span className="filter__count mono">{x.id === "all" ? t.items.length + 1 : counts[x.id]}</span>
+                <span className="filter__count mono">{x.id === "all" ? t.items.length + t.featured.length : counts[x.id]}</span>
               </button>
             );
           })}
@@ -69,9 +72,9 @@ export function Work({ t }: { t: Dictionary["work"] }) {
 
       <motion.div layout className="work">
         <AnimatePresence mode="popLayout">
-          {showFeatured && (
+          {featured.map((f) => (
             <motion.div
-              key="featured"
+              key={f.title}
               layout
               className="work__cell work__cell--feature"
               initial={{ opacity: 0, scale: 0.96 }}
@@ -115,7 +118,7 @@ export function Work({ t }: { t: Dictionary["work"] }) {
                 </div>
               </TiltCard>
             </motion.div>
-          )}
+          ))}
 
           {items.map((w) => {
             const isSite = w.tags.includes("web") || w.tags.includes("app");
