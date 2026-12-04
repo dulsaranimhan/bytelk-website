@@ -49,7 +49,6 @@ body::before {
   background-image: linear-gradient(rgba(154, 163, 178, 0.035) 1px, transparent 1px),
     linear-gradient(90deg, rgba(154, 163, 178, 0.035) 1px, transparent 1px);
   background-size: 64px 64px;
-  mask-image: radial-gradient(ellipse at 50% 30%, black 20%, transparent 75%);
 }
 
 main,
@@ -144,7 +143,7 @@ html[lang="si"] h3 {
   position: relative;
   overflow: hidden;
   isolation: isolate;
-  transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease), border-color 0.3s, background 0.3s;
+  transition: transform 0.3s var(--ease), border-color 0.3s, background 0.3s;
   white-space: nowrap;
 }
 .btn svg {
@@ -191,7 +190,6 @@ html[lang="si"] h3 {
 .btn--ghost {
   border-color: var(--line);
   background: rgba(255, 255, 255, 0.03);
-  backdrop-filter: blur(8px);
 }
 .btn--ghost:hover {
   border-color: rgba(255, 91, 31, 0.6);
@@ -218,6 +216,7 @@ html[lang="si"] h3 {
   background: radial-gradient(circle, rgba(255, 91, 31, 0.08), transparent 60%);
   pointer-events: none;
   z-index: 0;
+  will-change: transform;
 }
 @media (hover: none) {
   .cursor-glow {
@@ -244,12 +243,12 @@ html[lang="si"] h3 {
   padding: 8px 10px 8px 16px;
   border-radius: 999px;
   border: 1px solid transparent;
-  transition: background 0.4s, border-color 0.4s, backdrop-filter 0.4s;
+  transition: background 0.4s, border-color 0.4s;
 }
 .nav--solid .nav__inner {
   background: rgba(17, 19, 24, 0.7);
   border-color: var(--line);
-  backdrop-filter: blur(16px) saturate(140%);
+  backdrop-filter: blur(10px);
 }
 .nav__brand {
   display: flex;
@@ -322,9 +321,8 @@ html[lang="si"] h3 {
     display: block;
   }
   .nav__inner {
-    background: rgba(17, 19, 24, 0.7);
+    background: rgba(17, 19, 24, 0.92);
     border-color: var(--line);
-    backdrop-filter: blur(16px);
   }
   .nav__mobile {
     display: flex;
@@ -336,7 +334,6 @@ html[lang="si"] h3 {
     border-radius: 24px;
     background: rgba(17, 19, 24, 0.95);
     border: 1px solid var(--line);
-    backdrop-filter: blur(16px);
   }
   .nav__mobile a:not(.btn) {
     padding: 14px 10px;
@@ -392,8 +389,7 @@ html[lang="si"] h3 {
   border-radius: 999px;
   font-size: 14px;
   color: var(--muted);
-  background: rgba(255, 255, 255, 0.03);
-  backdrop-filter: blur(6px);
+  background: rgba(17, 19, 24, 0.6);
 }
 .dot {
   width: 8px;
@@ -506,14 +502,13 @@ html[lang="si"] h3 {
   width: min(260px, 50vw);
   aspect-ratio: 1;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(255, 91, 31, 0.45), transparent 65%);
-  filter: blur(30px);
+  background: radial-gradient(circle, rgba(255, 91, 31, 0.4), rgba(255, 91, 31, 0.12) 45%, transparent 70%);
   animation: pulse 4s ease-in-out infinite;
+  will-change: opacity;
 }
 @keyframes pulse {
   50% {
     opacity: 0.55;
-    transform: scale(1.1);
   }
 }
 .orbit {
@@ -674,6 +669,7 @@ html[lang="si"] h3 {
 }
 .marquee__track {
   display: flex;
+  will-change: transform;
   width: max-content;
   animation: marquee 32s linear infinite;
 }
@@ -1079,18 +1075,27 @@ html[lang="si"] h3 {
   background: var(--line);
 }
 .plan--hot {
-  background: conic-gradient(from var(--angle, 0deg), var(--ember), transparent 30%, transparent 60%, var(--ember-2) 85%, var(--ember));
-  animation: rotate 5s linear infinite;
+  background: none;
+  overflow: hidden;
+  isolation: isolate;
   box-shadow: 0 30px 80px -30px rgba(255, 91, 31, 0.55);
 }
-@property --angle {
-  syntax: "<angle>";
-  inherits: false;
-  initial-value: 0deg;
+.plan--hot::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: 50%;
+  top: 50%;
+  width: 200%;
+  aspect-ratio: 1;
+  translate: -50% -50%;
+  background: conic-gradient(var(--ember), transparent 30%, transparent 60%, var(--ember-2) 85%, var(--ember));
+  animation: rotate 6s linear infinite;
+  will-change: transform;
 }
 @keyframes rotate {
   to {
-    --angle: 360deg;
+    transform: rotate(360deg);
   }
 }
 .plan__inner {
@@ -1370,18 +1375,20 @@ html[lang="si"] h3 {
 .cta__box > *:not(.cta__grid) {
   position: relative;
 }
+
 .cta__grid {
   position: absolute;
-  inset: 0;
+  inset: -40px 0 0 -40px;
   background-image: linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
     linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
   background-size: 40px 40px;
-  mask-image: radial-gradient(ellipse at center, black, transparent 70%);
   animation: gridmove 8s linear infinite;
+  will-change: transform;
+  opacity: 0.55;
 }
 @keyframes gridmove {
   to {
-    background-position: 40px 40px;
+    transform: translate(40px, 40px);
   }
 }
 .cta__title {
