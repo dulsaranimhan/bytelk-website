@@ -1,36 +1,30 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ByteLK website
 
-## Getting Started
+Marketing site for ByteLK, a Sri Lankan digital studio (websites, apps, Facebook ads).
+Built with Next.js (App Router) and Motion for animations.
 
-First, run the development server:
+## Run it
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev     # http://localhost:3000
+npm run build   # production build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Where things are
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- `src/content/en.ts`: every piece of English text, prices and FAQ. Edit copy here.
+- `src/content/site.ts`: WhatsApp number, email and Facebook link. **Replace the placeholders before going live.**
+- `src/components/`: hero bit-field canvas, 3D logo chip, scramble text, pinned process scroller, tilt cards.
+- `public/work/`: screenshots of the sample projects (fictional businesses, labelled as samples on the site).
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Adding the Sinhala version
 
-## Learn More
+1. Copy `src/content/en.ts` to `src/content/si.ts` and translate the strings (keep the same shape; `locale: "si"`).
+2. Register it in `src/content/index.ts`.
+3. Add a `[lang]` route segment (or a `/si` route) that calls `getDictionary("si")`.
+   Yaldevi and Noto Sans Sinhala are already loaded, and `html[lang="si"]` switches headings and body to them.
 
-To learn more about Next.js, take a look at the following resources:
+## Deploy
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Push to GitHub and import the repo on Vercel (free tier is fine). Point your domain (e.g. bytelk.lk) at it.
