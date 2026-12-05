@@ -25,7 +25,7 @@ export function Nav({ t }: { t: Dictionary }) {
       transition={{ duration: 0.8, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
     >
       <div className="nav__inner">
-        <a href="#top" className="nav__brand" aria-label="ByteLK home">
+        <a href="#top" className="nav__brand" aria-label="ByteLK Labs home">
           <LogoMark size={34} chip="#eef0f3" alive />
           <Wordmark className="nav__wm" />
         </a>

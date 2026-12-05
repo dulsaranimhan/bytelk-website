@@ -1,6 +1,6 @@
-# ByteLK website
+# ByteLK Labs website
 
-Marketing site for ByteLK, a Sri Lankan digital studio (websites, apps, Facebook ads).
+Marketing site for ByteLK Labs, a Sri Lankan digital studio (websites, apps, Facebook ads).
 Built with Next.js (App Router) and Motion for animations.
 
 ## Run it

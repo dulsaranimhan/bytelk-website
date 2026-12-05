@@ -5,9 +5,9 @@
 export const en = {
   locale: "en",
   meta: {
-    title: "ByteLK | Websites, apps and ads for Sri Lankan business",
+    title: "ByteLK Labs | Websites, apps and ads for Sri Lankan business",
     description:
-      "ByteLK is a Sri Lankan digital studio. We build fast websites, booking and ordering apps, and Facebook ads that bring customers to local businesses.",
+      "ByteLK Labs is a Sri Lankan digital studio. We build fast websites, booking and ordering apps, and Facebook ads that bring customers to local businesses.",
   },
   nav: {
     links: [
@@ -221,7 +221,7 @@ export const en = {
     fine: "50% advance, 50% on handover. Facebook ad spend is paid by the client, separate from the management fee.",
   },
   why: {
-    kicker: "05 / Why ByteLK",
+    kicker: "05 / Why ByteLK Labs",
     title: "Small pieces, built right.",
     body: "A byte is eight bits, the smallest building block of every website and app. Our logo is one byte: 01001011. We sweat the small details so the whole thing works for your business.",
     points: [
@@ -263,7 +263,7 @@ export const en = {
     lead: "Send us a message on WhatsApp. Tell us what you sell and where you are, and we'll reply with a plan and a price.",
     whatsapp: "Chat on WhatsApp",
     email: "Email us",
-    whatsappMessage: "Hi ByteLK, I'd like a quote for my business.",
+    whatsappMessage: "Hi ByteLK Labs, I'd like a quote for my business.",
   },
   footer: {
     tagline: "Websites, apps and ads for Sri Lankan business.",
