@@ -116,7 +116,7 @@ export default function Home() {
                       </ul>
                       <a
                         className={`btn ${"hot" in p && p.hot ? "btn--ember btn--glow" : "btn--ghost"}`}
-                        href={whatsappLink(`Hi ByteLK, I'm interested in the ${p.name} package (Rs. ${p.price}).`)}
+                        href={whatsappLink(`Hi ByteLK Labs, I'm interested in the ${p.name} package (Rs. ${p.price}).`)}
                         target="_blank"
                         rel="noreferrer"
                       >
@@ -243,7 +243,7 @@ export default function Home() {
           <span>{t.footer.samples}</span>
         </div>
         <div className="footer__giant" aria-hidden="true">
-          Byte<span>LK</span>
+          Byte<span>LK</span> Labs
         </div>
       </footer>
     </>

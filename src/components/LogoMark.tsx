@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-// The ByteLK logo: a chip holding one byte, 01001011. Lit cells are the 1s.
+// The ByteLK Labs logo: a chip holding one byte, 01001011. Lit cells are the 1s.
 export const BYTE = [0, 1, 0, 0, 1, 0, 1, 1];
 
 const CELLS = [
@@ -58,7 +58,7 @@ export function LogoMark({ size = 36, boot = false, alive = false, className, ch
       viewBox="0 0 120 120"
       className={className}
       role="img"
-      aria-label="ByteLK logo"
+      aria-label="ByteLK Labs logo"
     >
       <rect x="10" y="22" width="100" height="76" rx="18" fill={chip} />
       {CELLS.map(([x, y], i) => (
@@ -82,6 +82,7 @@ export function Wordmark({ className }: { className?: string }) {
   return (
     <span className={className}>
       Byte<span className="ember">LK</span>
+      <span className="wm-labs">Labs</span>
     </span>
   );
 }
