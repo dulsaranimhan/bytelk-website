@@ -1154,9 +1154,6 @@ html[lang="si"] h3 {
   color: var(--muted);
   text-align: center;
 }
-.work__note {
-  margin-top: 20px;
-}
 .service-link {
   display: block;
   height: 100%;
