@@ -122,7 +122,8 @@ export function Work({ t }: { t: Dictionary["work"] }) {
 
           {items.map((w) => {
             const isSite = w.tags.includes("web") || w.tags.includes("app");
-            const real = "real" in w && w.real;
+            const client = "client" in w && w.client;
+            const real = client || ("real" in w && w.real);
             return (
             <motion.div
               key={w.title}
@@ -140,7 +141,7 @@ export function Work({ t }: { t: Dictionary["work"] }) {
                       <i />
                       <i />
                       <i />
-                      <span className="mono">{w.title.toLowerCase().replace(/[^a-z]+/g, "")}.lk</span>
+                      <span className="mono">{"domain" in w && w.domain ? w.domain : `${w.title.toLowerCase().replace(/[^a-z]+/g, "")}.lk`}</span>
                     </div>
                   )}
                   <div className={`browser__view ${"phone" in w && w.phone ? "browser__view--phone" : ""}`}>
@@ -160,7 +161,7 @@ export function Work({ t }: { t: Dictionary["work"] }) {
                       {w.type} · {w.place}
                     </p>
                   </div>
-                  <span className={`badge mono ${real ? "badge--real" : ""}`}>{real ? t.realBadge : t.sampleBadge}</span>
+                  <span className={`badge mono ${real ? "badge--real" : ""}`}>{client ? t.clientBadge : real ? t.realBadge : t.sampleBadge}</span>
                 </div>
               </TiltCard>
             </motion.div>
@@ -170,7 +171,6 @@ export function Work({ t }: { t: Dictionary["work"] }) {
       </motion.div>
 
       {!showFeatured && items.length === 0 && <p className="work__empty">{t.empty}</p>}
-      <p className="fine work__note">{t.sampleNote}</p>
     </div>
   );
 }

@@ -240,7 +240,6 @@ export default function Home() {
           <span>
             © {t.footer.year} {site.name}. {t.footer.rights}
           </span>
-          <span>{t.footer.samples}</span>
         </div>
         <div className="footer__giant" aria-hidden="true">
           Byte<span>LK</span> Labs
