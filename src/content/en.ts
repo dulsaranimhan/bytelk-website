@@ -126,7 +126,7 @@ export const en = {
     lead: "Real products we built, plus demo projects that show what your business could look like.",
     sampleBadge: "Sample",
     realBadge: "Our project",
-    sampleNote: "Samples use fictional businesses.",
+    clientBadge: "Client work",
     all: "All",
     filters: [
       { id: "web", label: "Websites" },
@@ -174,6 +174,8 @@ export const en = {
      },
     ],
     items: [
+      { img: "/work/client-flyers.jpg", title: "Client flyer pack", type: "Tuition & restaurant flyers", place: "Suurya · Burger Hut", tags: ["design", "ads"], client: true },
+      { img: "/work/bytelk-labs.jpg", title: "ByteLK Labs", type: "Agency website", place: "This site", tags: ["web"], real: true, domain: "bytelk-website.vercel.app" },
       { img: "/work/ridefix-logo.jpg", title: "RideFix logo", type: "Logo & app icon", place: "RideFix", tags: ["design"], real: true },
       { img: "/work/ridefix-banner.jpg", title: "RideFix launch banner", type: "Social cover & ad", place: "RideFix", tags: ["ads", "design"], real: true },
       { img: "/work/app-demo.jpg", title: "Kottu Corner", type: "Food ordering app", place: "Nugegoda", tags: ["app", "shop"], phone: true },
@@ -270,7 +272,6 @@ export const en = {
     taglineSi: "ඔබේ ව්‍යාපාරය, අපි ඩිජිටල් කරලා දෙනවා",
     year: "2026",
     rights: "All rights reserved.",
-    samples: "Projects marked Sample use fictional businesses.",
   },
 };
 
