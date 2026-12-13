@@ -51,7 +51,7 @@ export function Work({ t }: { t: Dictionary["work"] }) {
     <div ref={ref}>
       <div className="filters" role="tablist" aria-label="Filter work">
         <LayoutGroup id="work-filter">
-          {[{ id: "all", label: t.all }, ...t.filters].map((x) => {
+          {[{ id: "all", label: t.all }, ...t.filters.filter((f) => counts[f.id] > 0)].map((x) => {
             const on = filter === x.id;
             return (
               <button

@@ -29,7 +29,7 @@ export const en = {
     secondary: "See pricing",
     stats: [
       { value: 5, suffix: " days", label: "Starter site delivery" },
-      { value: 24900, prefix: "Rs. ", label: "Websites from" },
+      { value: 9500, prefix: "Rs. ", label: "Websites from" },
       { value: 100, suffix: "%", label: "Mobile friendly" },
     ],
     scroll: "Scroll",
@@ -54,7 +54,7 @@ export const en = {
         icon: "web",
         title: "Websites",
         body: "Landing pages and full business sites with WhatsApp, call and map buttons. Sinhala and English.",
-        tag: "from Rs. 24,900",
+        tag: "from Rs. 9,500",
         work: "web",
       },
       {
@@ -62,13 +62,13 @@ export const en = {
         title: "Online shops",
         body: "Sell up to 100 products with cart, cash on delivery, bank transfer and card payments.",
         tag: "from Rs. 119,000",
-        work: "shop",
+        work: "web",
       },
       {
         icon: "app",
         title: "Booking & ordering apps",
         body: "Customers book or order from their phone. You see every order in one simple list.",
-        tag: "from Rs. 95,000",
+        tag: "from Rs. 100,000",
         work: "app",
       },
       {
@@ -89,7 +89,7 @@ export const en = {
         icon: "design",
         title: "Flyers, posts & logos",
         body: "Print-ready flyers, monthly social media packs and a logo that people remember.",
-        tag: "from Rs. 3,500",
+        tag: "from Rs. 2,000",
         work: "design",
       },
     ],
@@ -178,8 +178,6 @@ export const en = {
       { img: "/work/bytelk-labs.jpg", title: "ByteLK Labs", type: "Agency website", place: "This site", tags: ["web"], real: true, domain: "bytelk-website.vercel.app" },
       { img: "/work/ridefix-logo.jpg", title: "RideFix logo", type: "Logo & app icon", place: "RideFix", tags: ["design"], real: true },
       { img: "/work/ridefix-banner.jpg", title: "RideFix launch banner", type: "Social cover & ad", place: "RideFix", tags: ["ads", "design"], real: true },
-      { img: "/work/app-demo.jpg", title: "Kottu Corner", type: "Food ordering app", place: "Nugegoda", tags: ["app", "shop"], phone: true },
-      { img: "/work/flyers.jpg", title: "Social post pack", type: "Facebook & Instagram posts", place: "Design", tags: ["ads", "design"] },
     ],
   },
   pricing: {
@@ -191,7 +189,7 @@ export const en = {
     packages: [
       {
         name: "Starter",
-        price: "24,900",
+        price: "9,500",
         note: "One page site",
         features: ["1 page website (landing page)", "Mobile friendly", "WhatsApp and call buttons", "Google Map and Facebook link", "Delivered in 5 days"],
       },
@@ -211,12 +209,12 @@ export const en = {
     ],
     extrasTitle: "More services",
     extras: [
-      ["Flyer / social post design", "Rs. 3,500"],
+      ["Flyer / social post design", "from Rs. 2,000"],
       ["Social media pack (12 posts)", "Rs. 18,000 / mo"],
-      ["Facebook page setup", "Rs. 9,500"],
+      ["Facebook page package", "from Rs. 7,000"],
       ["Facebook ad management", "Rs. 12,000 / mo"],
       ["Logo design", "Rs. 12,500"],
-      ["Booking or ordering web app", "from Rs. 95,000"],
+      ["Booking or ordering web app", "from Rs. 100,000"],
       ["Android app", "from Rs. 220,000"],
       ["Website care plan", "Rs. 4,500 / mo"],
     ],
