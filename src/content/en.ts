@@ -196,7 +196,7 @@ export const en = {
       },
       {
         name: "Business",
-        price: "54,900",
+        price: "30,000",
         note: "Full business site",
         hot: true,
         features: ["Up to 6 pages", "Sinhala and English", "Gallery, price list, contact form", "Google Business Profile setup", "1 month free changes"],
