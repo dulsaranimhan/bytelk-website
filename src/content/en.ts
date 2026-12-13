@@ -175,7 +175,7 @@ export const en = {
     ],
     items: [
       { img: "/work/soorya-bookshop.jpg", title: "Soorya Bookshop", type: "Online shop & WhatsApp ordering", place: "Radawana · Ambagaspitiya", tags: ["shop", "web"], client: true, domain: "sooryabooksop.vercel.app" },
-      { img: "/work/client-flyers.jpg", title: "Client flyer pack", type: "Tuition & restaurant flyers", place: "Suurya · Burger Hut", tags: ["design", "ads"], client: true },
+      { img: "/work/client-flyers.jpg", title: "Client flyer pack", type: "Tuition class flyers", place: "Suurya", tags: ["design", "ads"], client: true },
       { img: "/work/bytelk-labs.jpg", title: "ByteLK Labs", type: "Agency website", place: "This site", tags: ["web"], real: true, domain: "bytelk-website.vercel.app" },
       { img: "/work/ridefix-logo.jpg", title: "RideFix logo", type: "Logo & app icon", place: "RideFix", tags: ["design"], real: true },
       { img: "/work/ridefix-banner.jpg", title: "RideFix launch banner", type: "Social cover & ad", place: "RideFix", tags: ["ads", "design"], real: true },
