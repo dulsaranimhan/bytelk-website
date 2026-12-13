@@ -211,7 +211,7 @@ export const en = {
     extrasTitle: "More services",
     extras: [
       ["Flyer / social post design", "from Rs. 2,000"],
-      ["Social media pack (12 posts)", "Rs. 15,000 / mo"],
+      ["Social media pack (12 posts)", "Rs. 15,000"],
       ["Facebook page package", "from Rs. 7,000"],
       ["Facebook video ad, 30 sec (English)", "Rs. 4,500"],
       ["Logo design", "Rs. 4,500"],
