@@ -81,8 +81,8 @@ export const en = {
       {
         icon: "ads",
         title: "Facebook ads",
-        body: "Audience, ad design and a weekly report. We find the people near you who are ready to buy.",
-        tag: "Rs. 12,000 / month",
+        body: "Short 30 second video ads in English for your Facebook page, ready to boost to people near you.",
+        tag: "Video ad Rs. 4,500",
         work: "ads",
       },
       {
@@ -211,15 +211,15 @@ export const en = {
     extrasTitle: "More services",
     extras: [
       ["Flyer / social post design", "from Rs. 2,000"],
-      ["Social media pack (12 posts)", "Rs. 18,000 / mo"],
+      ["Social media pack (12 posts)", "Rs. 15,000 / mo"],
       ["Facebook page package", "from Rs. 7,000"],
-      ["Facebook ad management", "Rs. 12,000 / mo"],
-      ["Logo design", "Rs. 12,500"],
+      ["Facebook video ad, 30 sec (English)", "Rs. 4,500"],
+      ["Logo design", "Rs. 4,500"],
       ["Booking or ordering web app", "from Rs. 100,000"],
       ["Android app", "from Rs. 220,000"],
       ["Website care plan", "Rs. 4,500 / mo"],
     ],
-    fine: "50% advance, 50% on handover. Facebook ad spend is paid by the client, separate from the management fee.",
+    fine: "50% advance, 50% on handover. Facebook boost (ad spend) is paid by the client, separate from our price.",
   },
   why: {
     kicker: "05 / Why ByteLK Labs",
