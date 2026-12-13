@@ -97,8 +97,8 @@ export default function Home() {
             <div className="plans">
               {t.pricing.packages.map((p, i) => (
                 <Reveal key={p.name} delay={i * 0.1}>
+                  {"hot" in p && p.hot && <span className="plan__flag mono">{t.pricing.popular}</span>}
                   <div className={`plan ${"hot" in p && p.hot ? "plan--hot" : ""}`}>
-                    {"hot" in p && p.hot && <span className="plan__flag mono">{t.pricing.popular}</span>}
                     <div className="plan__inner">
                       <p className="plan__name">{p.name}</p>
                       <p className="plan__note">{p.note}</p>
